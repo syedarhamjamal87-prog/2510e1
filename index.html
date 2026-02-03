@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Contact Us</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="page">
+			<form class="contact-form" action="#" method="post" novalidate>
+				<h1 class="form-title">Contact Us</h1>
+				<p class="form-sub">We'd love to hear from you — send a message and we'll reply soon.</p>
+
+				<div class="field">
+					<label for="name">Name</label>
+					<input type="text" id="name" name="name" required placeholder="Your name" />
+				</div>
+
+				<div class="field">
+					<label for="email">Email</label>
+					<input type="email" id="email" name="email" required placeholder="you@example.com" />
+				</div>
+
+				<div class="field">
+					<label for="subject">Subject</label>
+					<input type="text" id="subject" name="subject" placeholder="Subject (optional)" />
+				</div>
+
+				<div class="field">
+					<label for="message">Message</label>
+					<textarea id="message" name="message" rows="6" required placeholder="Write your message..."></textarea>
+				</div>
+
+				<div class="actions">
+					<button type="submit" class="btn btn-primary">Send Message</button>
+					<button type="reset" class="btn btn-ghost">Reset</button>
+				</div>
+			</form>
+		</div>
+	</body>
+</html>
